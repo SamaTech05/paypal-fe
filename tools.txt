@@ -1,0 +1,6 @@
+SDLC is good using devops and agile frameworks.
+LINUX is open source
+SCRIPTING is automation
+GIT is a DVCS
+AWS is a cloud computing provider
+EC2 is a virtual server in the cloud
